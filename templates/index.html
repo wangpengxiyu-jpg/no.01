@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>视频下载器 - 全平台无水印下载</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📥</text></svg>">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">📥</span>
+                <h1>视频下载器</h1>
+            </div>
+            <p class="subtitle">支持抖音、哔哩哔哩、TikTok、YouTube 等平台 · 无水印下载</p>
+        </header>
+
+        <main class="main">
+            <div class="input-section">
+                <div class="input-wrapper">
+                    <textarea id="urlInput" placeholder="粘贴视频链接到这里&#10;&#10;支持直接粘贴分享文字，自动识别链接&#10;例如：https://www.douyin.com/video/..." rows="3"></textarea>
+                    <button id="downloadBtn" onclick="startDownload()">
+                        <span class="btn-icon">⬇️</span>
+                        <span class="btn-text">解析下载</span>
+                    </button>
+                </div>
+                <div id="errorMsg" class="error-msg" style="display:none"></div>
+            </div>
+
+            <div id="taskList" class="task-list"></div>
+
+            <div class="platforms-section">
+                <h2>支持的平台</h2>
+                <div class="platform-grid">
+                    <div class="platform-card">
+                        <span class="platform-icon">🎵</span>
+                        <span class="platform-name">抖音</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">📺</span>
+                        <span class="platform-name">哔哩哔哩</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">🎶</span>
+                        <span class="platform-name">TikTok</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">▶️</span>
+                        <span class="platform-name">YouTube</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">📱</span>
+                        <span class="platform-name">微博</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">📕</span>
+                        <span class="platform-name">小红书</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">🎬</span>
+                        <span class="platform-name">快手</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">🐦</span>
+                        <span class="platform-name">X/Twitter</span>
+                    </div>
+                    <div class="platform-card">
+                        <span class="platform-icon">📷</span>
+                        <span class="platform-name">Instagram</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <h2>功能特点</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚫</div>
+                        <h3>无水印下载</h3>
+                        <p>自动去除平台水印，下载原始高清视频</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>极速解析</h3>
+                        <p>智能识别链接，快速解析视频地址</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <h3>粘贴即用</h3>
+                        <p>支持直接粘贴分享文字，自动提取链接</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>多端适配</h3>
+                        <p>完美支持手机和电脑访问使用</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>仅供个人学习使用，请勿用于商业用途</p>
+            <p>请尊重视频创作者的版权</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
