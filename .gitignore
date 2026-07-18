@@ -1,0 +1,8 @@
+# Pake / Tauri 打包产物
+*.msi
+*.exe
+*.dmg
+*.AppImage
+node_modules/
+target/
+dist/
