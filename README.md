@@ -54,7 +54,7 @@ cargo -V
 ### 方式 A：直接用脚本（推荐）
 
 ```powershell
-./scripts/build.ps1 -Url "https://xiaoyibao.fnos.net/login"
+./scripts/build.ps1 -Url "https://fnos.net/"
 ```
 
 脚本会先检查 Node.js / Rust / 图标文件是否就绪，再拼出等效的
@@ -68,12 +68,12 @@ cargo -V
 cd D:\pake
 
 # 执行打包（首次会很慢，Rust 要编译一堆依赖，10-20 分钟正常）
-npx pake-cli https://xiaoyibao.fnos.net/login --name FeiNiu --icon ./feiniu.ico --width 1400 --height 900
+npx pake-cli https://fnos.net/ --name FeiNiu --icon ./feiniu.ico --width 1400 --height 900
 ```
 
 替换要点：
 
-- 地址已替换为你的飞牛访问域名 `https://xiaoyibao.fnos.net/login`（已经是域名 + 证书方式，不是自签 IP，符合要求）
+- 地址已替换为飞牛官网 `https://fnos.net/`（官网走正式证书，不存在自签证书问题；注意这是产品官网/首页，不是你自己 NAS 的管理后台，打包出的 App 打开后看到的是官网内容）
 - `--name` 是最终 exe 的文件名和窗口标题
 - 分辨率按你显示器调，飞牛的 Web UI 在 1400x900 下比较舒服
 
@@ -97,7 +97,7 @@ npx pake-cli https://xiaoyibao.fnos.net/login --name FeiNiu --icon ./feiniu.ico 
 示例：
 
 ```powershell
-./scripts/build.ps1 -Url "https://xiaoyibao.fnos.net/login" -HideTitleBar -Fullscreen -CnMirror
+./scripts/build.ps1 -Url "https://fnos.net/" -HideTitleBar -Fullscreen -CnMirror
 ```
 
 ## 五、必须提前想到的几个坑
