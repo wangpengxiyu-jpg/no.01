@@ -8,7 +8,7 @@
     避免每次手敲一长串命令。
 
 .PARAMETER Url
-    飞牛管理页面地址，建议使用带正式证书的域名，例如 https://nas.yibao.fun。
+    飞牛管理页面地址，建议使用带正式证书的域名，例如 https://xiaoyibao.fnos.net/login。
     若使用自签证书的 IP 地址，打包出的 App 大概率白屏，请先在浏览器中确认可
     正常访问。
 
@@ -44,10 +44,10 @@
     打包前把 npm registry 切到淘宝镜像，解决 npx 拉包慢的问题。
 
 .EXAMPLE
-    ./scripts/build.ps1 -Url "https://nas.yibao.fun"
+    ./scripts/build.ps1 -Url "https://xiaoyibao.fnos.net/login"
 
 .EXAMPLE
-    ./scripts/build.ps1 -Url "https://nas.yibao.fun" -HideTitleBar -Fullscreen -CnMirror
+    ./scripts/build.ps1 -Url "https://xiaoyibao.fnos.net/login" -HideTitleBar -Fullscreen -CnMirror
 #>
 
 [CmdletBinding()]
