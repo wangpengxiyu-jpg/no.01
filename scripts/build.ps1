@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     使用 Pake 将飞牛 NAS Web 管理页面打包为 Windows 桌面应用。
 
